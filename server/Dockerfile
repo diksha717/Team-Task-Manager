@@ -9,7 +9,7 @@ RUN npm install
 
 COPY . .
 
-RUN npm run prisma:migrate
+RUN npx prisma generate
 
 EXPOSE 5000
 
